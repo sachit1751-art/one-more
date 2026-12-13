@@ -1,0 +1,6 @@
+{
+  "name": "Character Portfolio",
+  "description": "An interactive character portfolio featuring a falling sequence, interactive UI, Mac apps, iPhone apps, 3D websites, and browser games.",
+  "request_native_permissions": false,
+  "capabilities": []
+}

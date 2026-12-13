@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sachit — Software Developer, AI Engineer, Full-Stack & Android Developer</title>
+  <meta name="description" content="Sachit is a student developer, software developer, and AI/prompt engineering enthusiast building full-stack apps, Android apps, AI integrations, and developer tools.">
+  <meta property="og:title" content="Sachit — Software Developer, AI Engineer, Full-Stack & Android Developer">
+  <meta property="og:description" content="Sachit is a student developer, software developer, and AI/prompt engineering enthusiast building full-stack apps, Android apps, AI integrations, and developer tools.">
+  <meta name="theme-color" content="#cfe4f8">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23ff5a2b'/%3E%3Cpath d='M24 22 12 32l12 10M40 22l12 10-12 10M35 16l-6 32' fill='none' stroke='%23fff' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Arms the opening sequence before first paint; if the main script never starts it, the page shows anyway. -->
+  <script>
+    (function (d) {
+      if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      d.classList.add('has-intro');
+      setTimeout(function () { if (!d.classList.contains('intro-run')) d.classList.remove('has-intro'); }, 4000);
+    })(document.documentElement);
+  </script>
+</head>
+<body>
+  <a class="skip" href="#about">Skip to content</a>
+
+  <!-- Opening sequence: a climb through cloud behind film bars. Removed once it has played. -->
+  <div class="intro" aria-hidden="true">
+    <div class="intro__fog"></div>
+    <i class="intro__cloud" style="--i:0;--x:-18vw;--w:86vw"></i>
+    <i class="intro__cloud" style="--i:1;--x:38vw;--w:92vw"></i>
+    <i class="intro__cloud" style="--i:2;--x:-30vw;--w:110vw"></i>
+    <i class="intro__cloud" style="--i:3;--x:22vw;--w:100vw"></i>
+    <i class="intro__cloud" style="--i:4;--x:-8vw;--w:120vw"></i>
+    <div class="intro__alt mono"><span class="intro__alt-cap">altitude</span><span class="intro__alt-num">0 m</span></div>
+    <i class="intro__bar intro__bar--t"></i>
+    <i class="intro__bar intro__bar--b"><span class="intro__cap mono">A portfolio in free fall</span></i>
+  </div>
+
+  <!-- The sky is one fixed backdrop that moves from morning to night as you fall -->
+  <div class="sky" aria-hidden="true">
+    <div class="sky__layer sky__layer--dawn"></div>
+    <div class="sky__layer sky__layer--day"></div>
+    <div class="sky__layer sky__layer--gold"></div>
+    <div class="sky__layer sky__layer--night"></div>
+    <div class="sky__sun"></div>
+    <div class="sky__stars"></div>
+  </div>
+
+  <header class="nav">
+    <a class="nav__logo" href="#top" aria-label="Back to top">&lt;/&gt;</a>
+    <span class="nav__sep" aria-hidden="true"></span>
+    <nav aria-label="Sections">
+      <a href="#about" data-nav="about">About</a>
+      <a href="#work" data-nav="work">Work</a>
+      <a href="#experience" data-nav="experience" class="nav__opt">Experience</a>
+      <a href="#contact" data-nav="contact">Contact</a>
+    </nav>
+  </header>
+
+  <aside class="alt" aria-hidden="true">
+    <span class="alt__cap">altitude</span>
+    <div class="alt__rail">
+      <div class="alt__mark"><span class="alt__val">3,800 m</span></div>
+    </div>
+    <span class="alt__cap">ground</span>
+  </aside>
+
+  <main id="top">
+    <section class="hero" id="hero">
+      <div class="clouds" data-clouds="hero"></div>
+      <h1 class="hero__name"></h1>
+      <div class="clouds clouds--front" data-clouds="heroFront"></div>
+      <div class="hero__seat">
+        <svg class="chair" viewBox="-230 -300 460 560" aria-hidden="true"></svg>
+        <span class="impact impact--ring" aria-hidden="true"></span>
+        <span class="impact impact--l" aria-hidden="true"></span>
+        <span class="impact impact--r" aria-hidden="true"></span>
+      </div>
+      <p class="hero__role mono"><span aria-hidden="true">&lt;/&gt;</span> <span class="hero__role-text"></span></p>
+      <p class="hero__hint mono">Scroll to jump <span class="hero__hint-arrow" aria-hidden="true">↓</span></p>
+    </section>
+
+    <section class="about" id="about">
+      <div class="clouds" data-clouds="about"></div>
+      <div class="stickers" aria-hidden="true"></div>
+      <div class="about__inner">
+        <p class="label mono about__label"></p>
+        <h2 class="about__title" data-split></h2>
+        <p class="about__body"></p>
+        <a class="about__cta" href="#work"><span class="about__cta-text"></span> <span aria-hidden="true">↓</span></a>
+      </div>
+    </section>
+
+    <section class="work" id="work">
+      <div class="clouds" data-clouds="work"></div>
+      <header class="work__head">
+        <h2 class="title" data-split></h2>
+        <p class="work__blurb"></p>
+      </header>
+      <div class="cards"></div>
+    </section>
+
+    <section class="exp" id="experience">
+      <div class="clouds" data-clouds="experience"></div>
+      <header class="exp__head">
+        <p class="label mono exp__label"></p>
+        <h2 class="title title--ink" data-split></h2>
+      </header>
+      <div class="route">
+        <svg class="route__svg" aria-hidden="true">
+          <path class="route__dots"></path>
+          <path class="route__trail"></path>
+        </svg>
+        <div class="route__plane" aria-hidden="true">
+          <svg viewBox="0 0 40 40"><path d="M3 20 37 6 27 35l-8-11z" fill="#fff" stroke="#14161a" stroke-width="2.5" stroke-linejoin="round"/><path d="M19 24 37 6" fill="none" stroke="#14161a" stroke-width="2.5" stroke-linecap="round"/></svg>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="clouds" data-clouds="contact"></div>
+      <div class="moon" aria-hidden="true"></div>
+      <div class="contact__top">
+        <p class="label mono contact__label"></p>
+        <div class="contact__head">
+          <h2 class="contact__title" data-split></h2>
+          <svg class="contact__underline" viewBox="0 0 600 20" preserveAspectRatio="none" aria-hidden="true"><path d="M4 12C90 4 180 16 300 9s200-6 296 3" pathLength="1"/></svg>
+        </div>
+        <div class="contact__mailrow">
+          <a class="contact__mail" href="#"></a>
+          <button class="contact__copy mono" type="button">Copy address</button>
+        </div>
+      </div>
+
+      <div class="strip">
+        <div class="landing" aria-hidden="true">
+          <span class="landing__shadow"></span>
+          <span class="landing__line"></span>
+          <span class="landing__ring"></span>
+          <span class="landing__puff landing__puff--l"></span>
+          <span class="landing__puff landing__puff--r"></span>
+          <span class="landing__tag mono">Touchdown. Mug intact.</span>
+        </div>
+        <div class="game">
+          <canvas class="game__canvas" aria-label="Mini game: jump over the brackets. Press space or tap to jump."></canvas>
+          <p class="game__hint mono" aria-live="polite">Press space or tap to play</p>
+        </div>
+        <footer class="foot">
+          <a class="foot__link foot__mail" href="#"></a>
+          <span class="foot__links"></span>
+          <a class="foot__link" href="#top">Back to top <span aria-hidden="true">↑</span></a>
+          <span class="foot__game mono">
+            <button class="foot__jump mono" type="button">Jump</button>
+            <span class="foot__score">0</span>
+            <span class="foot__best">Best 0</span>
+          </span>
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <!-- The falling character. Drawn and posed by js/main.js -->
+  <div class="actor" aria-hidden="true">
+    <div class="actor__intro">
+      <div class="actor__wind"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <div class="actor__body">
+        <svg class="actor__svg" viewBox="-300 -360 600 720" width="600" height="720"></svg>
+      </div>
+    </div>
+  </div>
+
+  <noscript><p style="padding:2rem;font-family:sans-serif">This portfolio is animated with JavaScript. Please enable it to see the page.</p></noscript>
+
+  <script src="js/content.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
